@@ -2,6 +2,9 @@ Welcome to the tm351vm-binder wiki!
 
 Unstructured notes at the moment regarding where various things are... Use `jupyter --paths` to list paths.
 
+[[Running the dockerised VCE in the cloud]]
+
+[[Managing Notebook Extensions]]
 
 `$HOME/.jupyter/nbconfig/notebook.json` is the settings file for parameters set using the `nbextensions` configurator.
 
