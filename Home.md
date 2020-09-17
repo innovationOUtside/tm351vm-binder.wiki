@@ -1,4 +1,4 @@
-Welcome to the `tm351vm-binder` wiki!
+Welcome to the `tm351vm-binder` wiki.
 
 
 This wiki provides informal guidance for taking the TM351 VCE further that is described in the module or the official software guide.
