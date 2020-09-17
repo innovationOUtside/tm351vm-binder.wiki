@@ -1,0 +1,1 @@
+ Use `jupyter --paths` to list paths.
