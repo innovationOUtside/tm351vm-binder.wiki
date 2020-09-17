@@ -67,8 +67,9 @@ We should probably look at finding a way to easily tighten security back up to o
 
 ### TO DO
 
-- a `sed` command that will update current/default rules to allow for external access*
-- should this be the default setting for the server anyway?
+- [ ] a `sed` command that will update current/default rules to allow for external access*
+- [ ] should this be the default setting for the server anyway?
+- [ ] is there a docker command that will expose the additional port on the already running container?
 
 
 ## Accessing the MongoDB database from VS Code on host
@@ -87,15 +88,27 @@ Run a query by clicking on a collection, hitting the magnifying glass / search i
 
 ![image](https://user-images.githubusercontent.com/82988/93116566-542d7480-f6b5-11ea-829b-4dbedbeae0dc.png)
 
-To do: add some authentication to the `mongod` startup? This would then require updated connection strings in the notebooks. 
-
 [Related issue](https://github.com/innovationOUtside/tm351vm-binder/issues/27)
 
 ### TO DO
 
-- a `sed` command that will update current/default rules to allow for external access*
-- should this be the default setting for the server anyway?
+- [ ] add some authentication to the `mongod` startup? This would then require updated connection strings in the notebooks. 
+- [ ] a `sed` command that will update current/default rules to allow for external access*
+- [ ] should this be the default setting for the server anyway?
+- [ ] is there a docker command that will expose the additional port on the already running container?
 
 ## Controlling the TM351VCE using the VS Code Docker Extension
+
+The [VS Code docker extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker) might provide a handy way of controlling the TM351 VCE.
+
+For example, we can access the command line inside the container using the extension:
+
+![image](https://user-images.githubusercontent.com/82988/93117505-e124fd80-f6b6-11ea-8bd7-90acf7028a21.png)
+
+
+### TO DO
+
+- can we also run, start and stop the container using the extension, either directly, or using `docker-compose`?
+
 
 [Related issue](https://github.com/innovationOUtside/tm351vm-binder/issues/28)
