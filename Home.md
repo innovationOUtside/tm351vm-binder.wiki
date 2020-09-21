@@ -3,6 +3,9 @@ Welcome to the `tm351vm-binder` wiki.
 
 This wiki provides informal guidance for taking the TM351 VCE further that is described in the module or the official software guide.
 
+*If you think that you can contribute something useful to the wiki, please do so...*
+
+---
 
 ## Managing and Customising the VCE
 
@@ -40,4 +43,4 @@ This wiki provides informal guidance for taking the TM351 VCE further that is de
 
 
 
-*If feel that you can contribute something useful to the wiki, please do so...*
+*Remember: if you think that you can contribute something useful to the wiki, please do so...*
