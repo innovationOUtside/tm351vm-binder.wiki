@@ -20,6 +20,9 @@ This wiki provides informal guidance for taking the TM351 VCE further than is de
 [[Accessing the TM351 VCE environment from a VS Code editor]]
 
 
+## Single User vs MultiUser Environments
+
+[[Jupyter notebook server, Jupyterhub, and TLJH]]
 
 ## Local and Remote hosting
 
@@ -37,7 +40,7 @@ This wiki provides informal guidance for taking the TM351 VCE further than is de
 
 [[Building Your Own Docker Image for the VCE]]
 
-[[Building a VirtulBox Virtual Machine for the VCE]]
+[[Building a VirtualBox Virtual Machine for the VCE]]
 
 
 
