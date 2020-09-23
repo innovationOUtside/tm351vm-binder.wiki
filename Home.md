@@ -22,7 +22,7 @@ This wiki provides informal guidance for taking the TM351 VCE further than is de
 
 ## Single User vs MultiUser Environments
 
-[[Jupyter notebook server, Jupyterhub, and TLJH]]
+[[Jupyter notebook server, JupyterHub, and TLJH]]
 
 ## Local and Remote hosting
 
