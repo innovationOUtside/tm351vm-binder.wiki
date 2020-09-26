@@ -7,7 +7,7 @@ This page includes sections on:
   - [Windows 10 (Home)](#windows-10-home)
 - [Running docker and installing the VCE](#running-docker-and-installing-the-vce)
 - [Known Issues](#known-issues)
-  - [Running Docker under WSL may cause your whole computer to slow down](#running-docker-under-wsl-may-cause-your-whole-computer-to-slow-down)
+  - [Win10 runs very slowly after installing WSL and Docker](#win10-runs-very-slowly-after-installing-wsl-and-docker)
 
 
 ### Installation
@@ -62,7 +62,7 @@ The following issues have been reported:
 
 ---
 
-#### Running Docker under WSL may cause your whole computer to slow down
+#### Win10 runs very slowly after installing WSL and Docker
 
 A fix described in [How to Stop WSL2 from Hogging All Your Ram With Docker](https://medium.com/@lewwybogus/how-to-stop-wsl2-from-hogging-all-your-ram-with-docker-d7846b9c5b37) suggests:
 
