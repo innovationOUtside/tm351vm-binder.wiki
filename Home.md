@@ -28,6 +28,8 @@ This wiki provides informal guidance for taking the TM351 VCE further than is de
 
 [[Running the dockerised VCE in the cloud]]
 
+[[Running the dockerised VCE on Windows]]
+
 [[Accessing the TM351 VCE Over a Local Network]]
 
 [[Running the TM351 VCE as a server on a Raspberry Pi]]
