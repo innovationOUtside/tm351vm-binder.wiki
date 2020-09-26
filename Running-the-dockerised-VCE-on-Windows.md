@@ -74,8 +74,8 @@ processors=2 # Makes the WSL 2 VM use two virtual processors
 ```
 2.  from Powershell with admin rights, restart WSL2 by typing: `Restart-Service LxssManager`
 
-You should be okay setting `memory=4GB` although you may find things, particularly in the second half of the course, run more smoothly by setting `memory=4GB`
+You should be okay setting `memory=2GB` although you may find things, particularly in the second half of the course, run more smoothly by setting `memory=4GB`
 
-[contributed]
+*[contributed]*
 
 ---
