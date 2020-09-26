@@ -3,12 +3,16 @@
 This page includes sections on:
 
 - [Installation](#installation)
+  - [Windows 10 Pro, Enterprise and Education](#windows-10-pro-enterprise-and-education)
+  - [Windows 10 (Home)](#windows-10-home)
 - [Running docker and installing the VCE](#running-docker-and-installing-the-vce)
 - [Known Issues](#known-issues)
 
 
 ### Installation
+ Installation may vary slightly depneding on what version of Windows you are running
 
+#### Windows 10 Pro, Enterprise and Education
 For Windows 10 Pro, Enterprise and Education users, follow the instructions on the Docker website for how to [*Install Docker Desktop
 on Windows*](https://docs.docker.com/docker-for-windows/install/). This will require you to:
 
@@ -19,6 +23,8 @@ on Windows*](https://docs.docker.com/docker-for-windows/install/). This will req
 -   Start the Docker application:
     -   search for Docker, and select Docker Desktop in the search
         results.
+
+#### Windows 10 (Home)
 
 For Windows 10 (Home) users, follow the instructions on the Docker website for how to [*Install Docker Desktop on Windows Home*](https://docs.docker.com/docker-for-windows/install-windows-home/). This will require you to:
 
