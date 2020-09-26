@@ -7,7 +7,7 @@ This page includes sections on:
   - [Windows 10 (Home)](#windows-10-home)
 - [Running docker and installing the VCE](#running-docker-and-installing-the-vce)
 - [Known Issues](#known-issues)
-  - [Running Docker under WSL may cause your hold computer to slow down](#running-docker-under-wsl-may-cause-your-whole-computer-to-slow-down)
+  - [Running Docker under WSL may cause your whole computer to slow down](#running-docker-under-wsl-may-cause-your-whole-computer-to-slow-down)
 
 
 ### Installation
