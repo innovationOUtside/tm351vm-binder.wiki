@@ -3,6 +3,7 @@
 This page includes sections on:
 
 - [Installation](#installation)
+- [Running docker and installing the VCE](#running-docker-and-installing-the-vce)
 - [Known Issues](#known-issues)
 
 
@@ -32,7 +33,9 @@ For Windows 10 (Home) users, follow the instructions on the Docker website for h
 If you are running an earlier version of Windows than Windows 10 Pro / Enterprise / Education / Home (2004+), you may still be able to run
 Docker using the [*Docker Toolbox*](https://docs.docker.com/toolbox/toolbox_install_windows/). This application is due to be retired in late 2020, but it may hang around for a little while after that...
 
-All Windows users should now be able to download the VCE container image from the Docker Hub, From the *Command Prompt* / terminal, run the command:
+## Running docker and installing the VCE
+
+With Docker installed, all Windows users should now be able to download the VCE container image from the Docker Hub, From the *Command Prompt* / terminal, run the command:
 
 `docker pull ousefuldemos ousefulcoursecontainers/ou-tm351:current`
 
