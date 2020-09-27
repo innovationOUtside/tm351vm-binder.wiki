@@ -13,6 +13,8 @@ This wiki provides informal guidance for taking the TM351 VCE further than is de
 
 [[Managing Notebook Extensions]]
 
+[[Docker Problems and Error Messages]]
+
 
 
 ## Accessing the VCE from Alternative User Interfaces
