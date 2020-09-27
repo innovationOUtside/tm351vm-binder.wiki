@@ -33,13 +33,13 @@ You should now be able to see the notebook server at [localhost:35180](http://lo
 
 Download the [`docker-compose.yml`](https://raw.githubusercontent.com/innovationOUtside/tm351vm-binder/master/docker-compose.yml) file to the directory that contains your `TM351VCE` directory (for example, download the file as `C:\users\yourusername\docker-compose.yml` / `/Users/yourusername/docker-compose.yml` / `/home/yourusername/docker-compose.yml`
 
-From a terminal using Mac/Linux or PowerShell prompt using Windows, change directory into `C:\users\yourusername\` (Windows) / `/Users/yourusername` (Mac) / `/home/yourusername` (Linux) and run the command:
+From a terminal using Mac/Linux or PowerShell prompt using Windows, change directory into the directory that contains the `TM351VCE` folder (eg `C:\users\yourusername\` (Windows) / `/Users/yourusername` (Mac) / `/home/yourusername` (Linux)) and then run the command:
+
+`docker-compose up -d`
 
 You should now be able to see the notebook server at [localhost:35180](http://localhost:35180) and use the token `letmein` to gain access.
 
 #### Additional docker-compose commands
-
-If you download this [`docker-compose.yaml`](https://raw.githubusercontent.com/innovationOUtside/tm351vm-binder/master/docker-compose.yml) file to the directory that contains your `TM351VCE` directory, you can run docker-compose in a detached mode from the command line / PowerShell prompt within that directory by issuing the command: `docker-compose up -d`
 
 You can stop the container by running the command: docker-compose stop and then restart it by issuing the command `docker-compose start` 
 
