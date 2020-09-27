@@ -15,7 +15,11 @@ Assuming that you have created a folder in your home directory (`C:\users\yourus
 
 Windows:
 
+Using PowerShell, in the folder that contains the `TM351VC` folder (eg `C:\users\yourusername`), run the command:
+
 `docker run --name tm351vce -d -p 35180:8888 -v $pwd\TM351VCE\notebooks:/home/jovyan/notebooks -v $pwd\TM351VCE\openrefine_projects:/home/jovyan/openrefine -e JUPYTER_TOKEN="letmein" ousefulcoursecontainers/ou-tm351:current`
+
+On Windows command prompt (?), you may have to replace `$pwd` with `%cd%`. *(I'm not sure if the path can then continue or you are stuck with just the current directory?)*
 
 If you encounter problems sharing directories, use the full path to the shared directory (eg paths taking the form `C:\users\yourusername\TM351VCE\notebooks` rather than `$pwd\TM351VCE\notebooks` in the `docker run` command).
 
