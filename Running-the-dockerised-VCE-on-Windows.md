@@ -50,7 +50,7 @@ This will download a Docker container image from which individual Docker contain
 
 To share files between your host computer, we recommend you create a folder at the following standard location:
 
-`C:\\Users\\your-username\\TM351VCE`
+`C:\Users\your-username\TM351VCE`
 
 This folder can be used to share files between your host computer and the VCE container.
 
