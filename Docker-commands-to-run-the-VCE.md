@@ -1,4 +1,4 @@
-To run the VCE from the commandline, we need to tell docker:
+To run the VCE from the commandline, we need to tell dDocker:
 
 - which docker image we want to build a container instance from;
 - what port mappings are required that map server ports running inside the container onto ports we can access on the host machine;
