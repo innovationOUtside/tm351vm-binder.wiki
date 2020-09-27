@@ -62,5 +62,3 @@ View container logs / logfile: `docker-compose logs`
 Show public ports on the container: `docker-compose port`
 
 
-`docker-compose up -d`
-
