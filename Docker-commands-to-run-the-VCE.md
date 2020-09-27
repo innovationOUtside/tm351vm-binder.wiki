@@ -13,7 +13,7 @@ To start the container, we can issue:
 
 Assuming that you have created a folder in your home directory (`C:\users\yourusername\TM351VCE` on Windows, `/Users/yourusername` on Mac, `/home/yourusername` on Linux), from a terminal using Mac/Linux or PowerShell prompt using Windows, change directory into `C:\users\yourusername\` (Windows) / `/Users/yourusername` (Mac) / `/home/yourusername` (Linux) and run the command:
 
-Windows:
+#### Windows:
 
 Using PowerShell, in the folder that contains the `TM351VC` folder (eg `C:\users\yourusername`), run the command:
 
@@ -23,7 +23,7 @@ On Windows command prompt (?), you may have to replace `$pwd` with `%cd%`. *(I'm
 
 If you encounter problems sharing directories, use the full path to the shared directory (eg paths taking the form `C:\users\yourusername\TM351VCE\notebooks` rather than `$pwd\TM351VCE\notebooks` in the `docker run` command).
 
-Mac/Linux:
+#### Mac/Linux:
 
 `docker run --name tm351vce -d -p 35180:8888 -v "$PWD/TM351VCE/notebooks:/home/jovyan/notebooks" -v "$PWD/TM351VCE/openrefine_projects:/home/jovyan/openrefine" -e JUPYTER_TOKEN="letmein" ousefulcoursecontainers/ou-tm351:current`
 
