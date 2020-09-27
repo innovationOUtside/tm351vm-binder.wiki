@@ -3,6 +3,8 @@ Check docker error messages here to see if there is a fix for your probelm...
 
 ## Pulling containers
 
+---
+
 __Issue:__ when running:
 
 ```
@@ -21,5 +23,10 @@ __Fix__: by default, docker will try to pull an image with tag `:latest`. There 
 
 ```
 docker pull ousefulcoursecontainers/ou-tm351:current
-``
+```
+
+---
+
+
+
 
