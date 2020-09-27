@@ -9,6 +9,8 @@ This wiki provides informal guidance for taking the TM351 VCE further than is de
 
 ## Managing and Customising the VCE
 
+[[docker commands to run the VCE]]
+
 [[Managing / Navigating the Jupyter server environment]]
 
 [[Managing Notebook Extensions]]
