@@ -1,4 +1,6 @@
-When reporting a problem, eg via [an issue](https://github.com/innovationOUtside/tm351vm-binder/issues), please start what operating system version you are using:
+To report a problem, issues with the VCE, please post a message to the module *Technical Help* forum, or post [an issue](https://github.com/innovationOUtside/tm351vm-binder/issues) on this repository.
+
+When reporting a problem, please start what operating system version you are using:
 
 - Windows: https://support.microsoft.com/en-us/help/13443/windows-which-version-am-i-running
 
