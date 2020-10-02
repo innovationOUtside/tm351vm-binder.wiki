@@ -17,7 +17,8 @@ This wiki provides informal guidance for taking the TM351 VCE further than is de
 
 [[Docker Problems and Error Messages]]
 
-
+[[Raising Issues / Reporting Problems With the Dockerised VCE]]
+What operating system version are you using?
 
 ## Accessing the VCE from Alternative User Interfaces
 
@@ -47,8 +48,6 @@ This wiki provides informal guidance for taking the TM351 VCE further than is de
 [[Building Your Own Docker Image for the VCE]]
 
 [[Building a VirtualBox Virtual Machine for the VCE]]
-
-
 
 
 
