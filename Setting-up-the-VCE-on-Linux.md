@@ -1,6 +1,6 @@
 ...which you think would be the easiest route but is the hardest in a novice environment:
 
-There's a permission issue on the shared folder, so we need to know how to do permissions properly, which I don't, and with a minimum of side effects on host. The easiest solution is possibly something to do with group permissions, but in the mean time, I think the following methods  work... (You should only need to follow one of them.)
+There's a permission issue on the shared folder, so we need to know how to do permissions properly, which I don't, and with a minimum of side effects on host. The easiest solution is possibly [something to do with group permissions](https://stackoverflow.com/questions/41100333/difference-between-docker-run-user-and-group-add-parameters), but in the mean time, I think the following methods  work... (You should only need to follow one of them.)
 
 
 ## METHOD 0
