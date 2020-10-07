@@ -17,6 +17,8 @@ This wiki provides informal guidance for taking the TM351 VCE further than is de
 
 [[Docker Problems and Error Messages]]
 
+[[Setting up the VCE on Linux]]
+
 [[Raising Issues / Reporting Problems With the Dockerised VCE]]
 
 
