@@ -7,6 +7,9 @@ There's a permission issue on the shared folder, so we need to know how to do pe
 Even as root:
 
 ```
+
+docker rm -f tm351vce
+
 docker run --name tm351vce -d -p 35180:8888 -v "$PWD/TM351VCE/notebooks:/home/jovyan/notebooks" -v "$PWD/TM351VCE/openrefine_projects:/home/jovyan/openrefine" -e JUPYTER_TOKEN="letmein" --user 1234 ousefulcoursecontainers/ou-tm351:current
 
 docker exec -u 0 tm351vce chown -R jovyan /home/jovyan
