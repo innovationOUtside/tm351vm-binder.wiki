@@ -7,12 +7,14 @@ There's a permission issue on the shared folder, so we need to know how to do pe
 Even as root, run the container using a specific user ID:
 
 ```
-
+# Clear any pre-existing tm351vce container
 docker rm -f tm351vce
 
+# Start the container with a prespecified user ID ( --user 1234)
 docker run --name tm351vce -d -p 35180:8888 -v "$PWD/TM351VCE/notebooks:/home/jovyan/notebooks" -v "$PWD/TM351VCE/openrefine_projects:/home/jovyan/openrefine" -e JUPYTER_TOKEN="letmein" --user 1234 ousefulcoursecontainers/ou-tm351:current
 
-# Change the ownership permissions on/home/jovyan
+# Set the correct the ownership permissions on/home/jovyan inside the container
+# The `docker exec -u 0` command lets us run a command inside the container as root
 docker exec -u 0 tm351vce chown -R jovyan /home/jovyan
 ```
 
